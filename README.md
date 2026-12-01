@@ -1,7 +1,7 @@
 <!-- Banner -->
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:2C3F26,100:6B9459&height=200&section=header&text=Arul%20Michael&fontSize=50&fontColor=ffffff&animation=fadeIn)
 
-Hii, I'm Arul Michael
+Hii, I'm Arul Michael Antony FR
 
 **M.S. Computer Science** @ DePaul University, Chicago  
 **AI/ML Engineer** | **Generative AI** | **MLOps**
