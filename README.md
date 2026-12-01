@@ -62,7 +62,7 @@ Master of Science in Computer Science
 ---
 
 ## Let's Connect
-Email: [felixarulmichael@gmail.com](mailto:felixarulmichael@gmail.com)  
+Email: [felixarulmichael@gmail.com](mailto:arulmichael980@gmail.com)  
 LinkedIn: [linkedin.com/in/arul-m-661260187](https://www.linkedin.com/in/arul-m-661260187/?isSelfProfile=true)  
 Kaggle: [kaggle.com/arulmichaelantony](https://www.kaggle.com/arulmichaelantony)  
 
